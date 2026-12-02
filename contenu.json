@@ -1,0 +1,1336 @@
+{
+ "titre": "Les mots du design",
+ "chapo": "Vélo, sneaker, montre, immeuble, tableau : comment dire ce que tu vois, nommer l'époque qui parle à travers un objet, et remplacer « c'est beau » par une phrase que l'autre comprend. Les mouvements de 1860 à aujourd'hui, le vocabulaire de la forme, de la matière et du détail, puis une fiche pour décrire n'importe quoi en six cases.",
+ "meta": "Cours · Design · 45 min",
+ "hook": "« C'est joli » n'est pas une phrase. Ce cours te donne les mots qui en font une.",
+ "img": "img/",
+ "photo_une": {
+  "src": "une.jpg",
+  "cap": "Radio-phono Braun SK 4 de 1956 posé sur une étagère de musée : caisse blanche à grilles de haut-parleur en lamelles noires, flancs en bois clair, couvercle en plexiglas transparent au-dessus d'un disque noir à étiquette orange et des boutons gris. Photo : Alf van Beem, CC0"
+ },
+ "chapitres": [
+  {
+   "titre": "Regarder",
+   "accroche": "« C'est joli » ne dit rien à personne. Cinq questions suffisent pour dire pourquoi.",
+   "chiffre": {
+    "v": "5 regards",
+    "t": "silhouette, proportion, matière, détail, époque : cinq questions à poser à n'importe quel objet avant d'ouvrir la bouche. Tout le cours tient dans cet ordre."
+   },
+   "paras": [
+    "Quand tu dis « j'aime ce vélo », personne ne peut rien en faire : ni un vendeur, ni un designer, ni Claude. Hier soir, devant quatre vélos, tu as pourtant écrit « cadre monochrome, alu brut, tubes aéro, roues hautes, composants noirs ». Ce sont déjà cinq mots de design, et ils ont suffi pour trier douze vélos. Ce cours te donne les autres : les mots pour dire ce que tes yeux voient, pour qu'une photo, une demande ou un brief disent la même chose à tout le monde.",
+    "Un designer regarde dans un ordre, toujours le même. D'abord la silhouette, c'est-à-dire le contour que tu vois de loin. Puis les proportions : ce qui est gros, ce qui est fin, ce qui domine. Puis la matière et son fini, ce dont l'objet est fait et comment sa surface a été traitée. Puis les détails, là où deux pièces se rencontrent. Enfin l'époque : ce que l'objet cite, volontairement ou non. Cet ordre n'est pas une coquetterie, c'est celui de l'œil : tu vois une silhouette à vingt mètres, une matière à deux mètres, une couture à vingt centimètres.",
+    "Trois mots reviennent dans toutes les discussions et il vaut mieux les séparer tout de suite. La forme, c'est le dessin de l'objet. La fonction, c'est ce qu'il fait. Le style, c'est la famille de formes d'une époque. En 1896, l'architecte américain Louis Sullivan écrit que « la forme suit toujours la fonction » : les modernistes en feront leur devise pendant soixante ans. En 1966, Robert Venturi répond que « moins, c'est ennuyeux ». Ce cours ne prend pas parti. Les deux phrases sont des outils pour décrire, pas des camps.",
+    "La grille la plus vieille est aussi la plus solide. Il y a deux mille ans, l'architecte romain Vitruve juge un bâtiment sur trois critères : firmitas, utilitas, venustas, autrement dit solide, utile, beau. Essaie sur une montre : tient-elle (boîtier, étanchéité), sert-elle (lisibilité, confort), plaît-elle (proportions, finitions) ? Quand un objet te gêne sans que tu saches pourquoi, place ta gêne dans l'une des trois colonnes. Souvent, c'est une colonne qui déborde sur les autres : une montre très belle qu'on ne peut pas lire, un vélo très léger qu'on n'ose pas garer.",
+    "Voilà comment le cours fonctionne. Chaque chapitre te donne dix à quinze mots, toujours avec l'exemple avant le terme, un tableau pour retenir, et deux ou trois questions pour vérifier que c'est entré. Les quatre premiers chapitres sont le vocabulaire de base, valable pour tout : forme, matière, détail. Les trois suivants sont les époques, de 1860 à aujourd'hui, avec un détour par le Japon et la Corée puisque tu y es. Les cinq derniers appliquent tout ça à ton vélo, une montre, une paire, un immeuble, un tableau. Le dernier chapitre est une fiche à garder, avec la phrase type qui remplace « c'est beau »."
+   ],
+   "tableau": {
+    "cols": [
+     "Le regard",
+     "La question"
+    ],
+    "rows": [
+     [
+      "Silhouette",
+      "Quel contour, de loin ?"
+     ],
+     [
+      "Proportion",
+      "Quoi domine quoi ?"
+     ],
+     [
+      "Matière",
+      "En quoi, quel fini ?"
+     ],
+     [
+      "Détail",
+      "Comment c'est joint ?"
+     ],
+     [
+      "Époque",
+      "Ça cite qui ?"
+     ]
+    ]
+   },
+   "note": "Le mot « design » est lui-même un piège en français : il désigne la discipline (concevoir un objet) et, dans la bouche de tout le monde, un style (« c'est design », pour dire épuré et récent). Dans ce cours, design veut dire la façon dont un objet a été dessiné. Le style, lui, a des noms précis : tu vas les apprendre.",
+   "citation": "Ne dis plus « c'est beau », dis ce que tes yeux ont fait, et dans quel ordre.",
+   "quiz": [
+    {
+     "q": "Dans quel ordre un œil découvre un objet ?",
+     "options": [
+      "Détail, matière, silhouette",
+      "Silhouette, matière, détail",
+      "Matière, silhouette, détail"
+     ],
+     "bonne": 1,
+     "ok": "Du loin au près : le contour à vingt mètres, la matière à deux mètres, la couture à vingt centimètres.",
+     "ko": "Non : l'œil va du loin au près. La silhouette d'abord, le détail en dernier."
+    },
+    {
+     "q": "« La forme suit la fonction » : qui l'a écrit en premier ?",
+     "options": [
+      "Le Corbusier",
+      "Louis Sullivan",
+      "Dieter Rams"
+     ],
+     "bonne": 1,
+     "ok": "Louis Sullivan, architecte de Chicago, en 1896, à propos des premiers gratte-ciel. Les modernistes en ont fait leur devise.",
+     "ko": "Non : Louis Sullivan, en 1896, dans un texte sur les immeubles de bureaux de Chicago."
+    },
+    {
+     "q": "Vitruve jugeait un bâtiment sur trois critères : solide, utile, beau.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 0,
+     "ok": "Vrai : firmitas, utilitas, venustas. La grille a deux mille ans et marche encore pour une montre.",
+     "ko": "C'est vrai : solide, utile, beau. Trois colonnes où ranger ce qui te gêne dans un objet."
+    }
+   ],
+   "photo": {
+    "src": "bauhaus.jpg",
+    "cap": "Bâtiment du Bauhaus à Dessau sous un ciel bleu : grande façade vitrée en mur-rideau à gauche, volume gris à fenêtres rectangulaires et lettres blanches « BAUHAUS » à droite, porte rouge. Photo : JensKunstfreund, CC BY-SA 4.0"
+   }
+  },
+  {
+   "titre": "Forme",
+   "accroche": "Avant la couleur, avant la marque : le contour. Deux chaises, deux lignes, deux mondes.",
+   "chiffre": {
+    "v": "2 lignes",
+    "t": "la droite et la courbe. Presque tout le vocabulaire de la forme dit laquelle des deux gagne, et comment."
+   },
+   "paras": [
+    "La silhouette, c'est l'objet réduit à son ombre. Une sneaker est basse ou montante, un vélo a un tube supérieur horizontal ou incliné, une montre est ronde, carrée ou en tonneau. Le premier tri est simple : droite ou courbe, angles ou arrondis ? On dit géométrique quand les droites, les cercles et les angles droits commandent, comme sur la chaise rouge et bleue de Rietveld. On dit organique quand la forme semble avoir poussé plutôt qu'avoir été tracée, comme la chaise Panton, une seule vague de plastique.",
+    "Une ligne a un caractère, et les mots existent pour le dire. Tendue : un seul trait, sans mou, comme le tube supérieur d'un vélo de piste. Molle : la ligne hésite, s'affaisse. Nerveuse : beaucoup de cassures rapprochées. Un objet à arêtes vives est anguleux ; un objet à courbes pleines est galbé, le mot désigne une courbe bombée, comme une hanche. Fluide veut dire que les lignes s'enchaînent sans rupture. Profilé ou aéro veut dire que la forme a été dessinée par l'air : goutte d'eau, ou goutte d'eau coupée net à l'arrière, ce qu'on appelle une queue de Kamm.",
+    "La proportion, c'est le rapport entre les parties. Élancé : haut et fin. Trapu : bas et large. Massif : lourd à l'œil. Aérien : qui semble ne rien peser. Ramassé : compact, tout rentré. Ajoute la question du poids visuel : où la masse se trouve-t-elle ? Une sneaker épaisse a toute sa masse dans la semelle, on parle de hauteur de semelle, ou stack ; une Samba a la sienne à plat sur le sol. Une montre de 40 millimètres et 8 millimètres d'épaisseur se lit fine ; la même en 15 millimètres se lit épaisse, et le mot familier tombe tout seul : une rondelle.",
+    "Vient ensuite l'équilibre. Symétrie : un côté répond à l'autre. Asymétrie : un déséquilibre voulu, qui crée du mouvement. Rythme : des éléments qui se répètent à intervalles, comme les colonnes d'une façade, les rayons d'une roue ou les index d'un cadran. Tension : deux forces qui tirent, la plus visible étant le porte-à-faux, une masse qui avance au-dessus du vide. Et le vide lui-même compte autant que le plein : un cadre de vélo, c'est surtout des trous, deux triangles. On parle d'espace négatif pour désigner ce que l'objet découpe autour de lui.",
+    "Un mot sur le nombre d'or, environ 1,618, qu'on cite pour le Parthénon, pour le logo Apple, pour tout. En 1992, le mathématicien George Markowsky a montré que la plupart de ces mesures sont choisies après coup pour tomber juste. Tu n'as pas besoin de magie pour parler de proportion : dis les rapports. « La hauteur fait deux fois la largeur », « le cadran occupe presque tout le boîtier », « la semelle fait un tiers de la chaussure ». Un chiffre simple vaut mieux qu'un mythe, et il se vérifie avec un mètre."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Ce qu'il décrit"
+    ],
+    "rows": [
+     [
+      "Géométrique",
+      "Droites et cercles commandent"
+     ],
+     [
+      "Organique",
+      "Courbes qui semblent poussées"
+     ],
+     [
+      "Tendu",
+      "Une ligne sans mou"
+     ],
+     [
+      "Galbé",
+      "Une courbe bombée"
+     ],
+     [
+      "Élancé",
+      "Haut et fin"
+     ],
+     [
+      "Trapu",
+      "Bas et large"
+     ],
+     [
+      "Porte-à-faux",
+      "Une masse au-dessus du vide"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "rietveld.jpg",
+     "cap": "Chaise rouge et bleue de Gerrit Rietveld vue de côté sur fond gris : dossier rouge incliné, assise bleu sombre, structure de lattes noires aux extrémités coupées en jaune. Photo : Pedja Hadži-Manović (Phadzim), CC BY 4.0"
+    },
+    {
+     "src": "panton.jpg",
+     "cap": "Chaise Panton bleue brillante en une seule pièce de plastique moulé, en courbe en S, exposée seule sur un socle gris de musée. Photo : Tokumeigakarinoaoshima, CC0"
+    }
+   ],
+   "note": "« Minimaliste » n'est pas un mot de forme mais de quantité : peu d'éléments. Une chaise peut être minimaliste et courbe (Panton) ou minimaliste et anguleuse (Rietveld). Quand tu dis minimaliste, ajoute toujours la ligne : « minimaliste et tendu », « minimaliste et galbé ». Sinon l'autre imagine ce qu'il veut.",
+   "citation": "Une forme, c'est une ligne qui a pris un parti : la droite ou la courbe.",
+   "quiz": [
+    {
+     "q": "Un vélo dont le tube supérieur descend vers la selle, on dit qu'il est :",
+     "options": [
+      "Horizontal",
+      "Sloping",
+      "Cantilever"
+     ],
+     "bonne": 1,
+     "ok": "Sloping, ou géométrie compacte : popularisée par le Giant TCR à la fin des années 1990.",
+     "ko": "Non : sloping, ou géométrie compacte. Horizontal, c'est le tube droit des vélos classiques."
+    },
+    {
+     "q": "Lequel de ces mots ne parle pas de proportion ?",
+     "options": [
+      "Élancé",
+      "Trapu",
+      "Brossé"
+     ],
+     "bonne": 2,
+     "ok": "Brossé est un fini de surface. Élancé et trapu décrivent le rapport entre hauteur et largeur.",
+     "ko": "Non : brossé décrit la surface, pas la proportion. C'est le chapitre suivant."
+    },
+    {
+     "q": "Le Parthénon a été dessiné sur le nombre d'or.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Rien ne le prouve : Markowsky (1992) a montré que ces mesures sont arrangées après coup. Dis les rapports, pas la magie.",
+     "ko": "C'est faux, ou du moins jamais démontré : les mesures qui tombent sur 1,618 sont choisies après coup."
+    }
+   ]
+  },
+  {
+   "titre": "Matière",
+   "accroche": "Alu brut, béton brut, cuir brut : le même mot pour dire qu'on n'a rien caché.",
+   "chiffre": {
+    "v": "4 finis",
+    "t": "mat, satiné, poli, brossé : la lumière glisse, accroche ou se brise selon le fini. C'est ce que ton œil lit à deux mètres, avant même la couleur."
+   },
+   "paras": [
+    "Trois mots que tout le monde mélange. La matière, c'est ce dont l'objet est fait : aluminium, béton, cuir, laine. Le fini, c'est le traitement de sa surface : brut, poli, peint. La texture, c'est ce que la main sentirait : lisse, grainé, strié. Ton « alu brut », c'est une matière et un fini : du métal laissé nu, souvent avec ses soudures visibles. Le béton brut garde l'empreinte des planches ou des banches qui l'ont moulé. Le cuir pleine fleur garde sa couche extérieure avec son grain. Derrière ces trois « brut », une même idée, chère aux modernistes depuis le Bauhaus : montrer la matière vraie, ne pas la maquiller.",
+    "Les finis se classent par la façon dont ils renvoient la lumière. Mat : la lumière est absorbée, pas de reflet. Satiné : un reflet doux, diffus. Poli ou brillant : un miroir. Brossé : des lignes fines et parallèles, le reflet se déplace avec l'angle. Sablé ou grenaillé : un mat uniforme et légèrement granuleux. Anodisé : pour l'aluminium, une couleur qui est dans le métal et non posée dessus, comme sur un MacBook. Peint, laqué, chromé complètent la liste. Sur une montre, l'alternance d'un flanc brossé et d'un biseau poli dessine chaque arête : c'est ce qui rend un boîtier « lisible », et cher à l'œil.",
+    "La texture a aussi ses mots. Lisse, grainé, gaufré, côtelé, strié, nervuré. Ajouré ou perforé quand elle est percée. Tressé, tissé, maillé quand elle est faite de fils. Moleté pour les petites stries en relief qui donnent de la prise : la couronne d'une montre, un bouchon, un axe de pédale. Bouchardé pour un béton martelé après démoulage, qui perd sa peau lisse et montre ses graviers : c'est la texture du Barbican, à Londres. Sur une sneaker, les matières ont leurs noms : cuir lisse, cuir grainé, nubuck (le côté fleur poncé, velouté et serré), daim (le côté chair, plus pelucheux), mesh (la maille ouverte), verni. Dire « daim » pour du nubuck n'est pas grave en soirée ; dans un brief d'usine, ça change le prix.",
+    "La patine est la façon dont une matière vieillit, quand elle vieillit bien. Le laiton fonce, le cuir s'assouplit et brille aux frottements, le jean brut se délave là où le corps plie, l'acier se raye et les rayures finissent par faire une surface. On dit qu'une matière patine quand le temps l'améliore, qu'elle s'use quand il la dégrade. Le plastique, en général, ne patine pas : il jaunit ou se raye. « Ça va bien patiner » est un compliment précis : la pièce est faite d'une matière qui a une seconde vie. C'est aussi le fond de l'idée japonaise de wabi-sabi, qu'on verra plus loin.",
+    "Restent les mots de caractère. Une matière est dite chaude (bois, cuir, laiton, laine) ou froide (acier, verre, béton). Lourde ou légère, à l'œil autant qu'à la main. Noble ou pauvre, deux mots chargés que l'histoire du design a renversés deux fois : le brutalisme a rendu noble le béton de chantier, Memphis a mis du stratifié de cuisine sur des meubles de galerie. Dernier mot utile : assumé. Un plastique qui ressemble à du plastique est assumé ; un plastique qui imite le bois est une imitation. Le skaï qui joue au cuir, le « effet bois », le faux marbre : dis imitation, et dis si elle est réussie."
+   ],
+   "tableau": {
+    "cols": [
+     "Fini",
+     "Comment la lumière réagit"
+    ],
+    "rows": [
+     [
+      "Mat",
+      "Absorbée, aucun reflet"
+     ],
+     [
+      "Satiné",
+      "Reflet doux, diffus"
+     ],
+     [
+      "Poli",
+      "Miroir"
+     ],
+     [
+      "Brossé",
+      "Reflet en lignes fines"
+     ],
+     [
+      "Sablé",
+      "Mat uniforme, granuleux"
+     ],
+     [
+      "Anodisé",
+      "Couleur dans le métal"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "beton.jpg",
+    "cap": "Colonnes en béton bouchardé à surface granuleuse bordant un passage couvert et un bassin au Barbican Estate à Londres, sol en briques rouges et lumière sombre. Photo : Julian Herzog, CC BY 4.0"
+   },
+   "note": "« Alu brut » sur un vélo désigne le plus souvent un cadre non peint mais protégé par un vernis transparent ou une anodisation claire : le métal reste visible, il n'est pas vraiment nu. Un cadre vraiment nu se dit poli ou « raw », et il demande de l'entretien contre l'oxydation. Vérifie la fiche avant d'acheter pour la matière.",
+   "citation": "Dis la matière, puis le fini, puis ce qu'elle deviendra dans dix ans.",
+   "quiz": [
+    {
+     "q": "Sur une montre, les flancs du boîtier sont souvent brossés et les biseaux polis. Pourquoi ?",
+     "options": [
+      "Pour résister aux rayures",
+      "Pour que la lumière dessine les arêtes",
+      "Parce que le polissage coûte moins cher"
+     ],
+     "bonne": 1,
+     "ok": "L'alternance brossé-poli fait ressortir chaque arête : c'est ce qui rend un boîtier lisible et cher à l'œil.",
+     "ko": "Non : c'est un jeu de lumière. Le poli attrape le reflet sur l'arête, le brossé calme les surfaces."
+    },
+    {
+     "q": "Lequel est une texture et non un fini ?",
+     "options": [
+      "Moleté",
+      "Mat",
+      "Satiné"
+     ],
+     "bonne": 0,
+     "ok": "Moleté : les petites stries en relief d'une couronne de montre. Ça se sent sous le doigt.",
+     "ko": "Non : moleté. Mat et satiné parlent du reflet, pas du relief."
+    },
+    {
+     "q": "« Béton brut » veut dire :",
+     "options": [
+      "Béton de mauvaise qualité",
+      "Béton laissé tel qu'il sort du coffrage",
+      "Béton peint en gris"
+     ],
+     "bonne": 1,
+     "ok": "Il garde l'empreinte des planches ou des banches. C'est de là que vient le mot brutalisme.",
+     "ko": "Non : brut = laissé tel que démoulé, avec les traces du coffrage. Rien à voir avec la qualité."
+    }
+   ]
+  },
+  {
+   "titre": "Détail",
+   "accroche": "Le prix se cache dans les deux millimètres où deux pièces se rencontrent.",
+   "chiffre": {
+    "v": "2 mm",
+    "t": "la largeur d'un chanfrein, d'une surpiqûre ou d'un joint. C'est là qu'un objet dit s'il a été dessiné jusqu'au bout, ou lâché en route."
+   },
+   "paras": [
+    "Un détail, c'est presque toujours une rencontre : deux surfaces, deux pièces, deux matières. Les arêtes d'abord. Une arête vive est un angle net. Un chanfrein est une arête coupée à plat, en biais : l'iPhone 5 en avait un, brillant, tout autour. Un congé est une arête arrondie. Un rayon, c'est la taille de cet arrondi : serré ou généreux. Les designers parlent de « famille de rayons » : sur un objet cohérent, tous les arrondis se ressemblent. Quand tu sens qu'un objet « fait cheap » sans savoir pourquoi, regarde ses rayons : souvent, ils ne sont pas cohérents, et tu as ta phrase.",
+    "Ensuite, les jonctions. Sur un cadre de vélo en acier, les tubes se rejoignent dans des raccords, des manchons brasés, parfois découpés comme de la dentelle : c'est le signe du vélo classique. Sur un cadre en aluminium, les tubes sont soudés, et le cordon de soudure reste visible, en petites écailles régulières ; les amateurs appellent ça une « pile de pièces ». On peut aussi poncer la soudure jusqu'à la faire disparaître : la jonction devient lisse. Montrer ou cacher la jonction est un choix de style, pas de qualité. La même question se pose partout : vis apparentes ou cachées, coutures dehors ou dedans.",
+    "La couture est le détail roi du vêtement et de la sneaker. Une couture assemble ; une surpiqûre est une couture visible, souvent décorative, qui souligne un bord. Un bord franc est coupé net sans finition ; un bord rentré est replié. Les empiècements d'une sneaker sont cousus les uns sur les autres, ou soudés sans couture : on dit alors que la tige est « clean », sans surpiqûre. Couture visible égale signal artisanal ; absence de couture égale signal technique. Sur une montre, les huit vis de la lunette de la Royal Oak, en 1972, ont fait de la fixation un ornement : le détail est devenu le style.",
+    "Puis vient ce que les Anglais appellent fit and finish, l'ajustement et la finition. Le jeu : l'espace entre deux pièces, qui doit être constant. L'alignement : une couture qui tombe en face de l'autre, un logo centré. Affleurant : deux surfaces au même niveau, sans marche. En horlogerie, l'anglage est le biseau poli au bord des pièces du mouvement, et le poli à la main est le marqueur de la haute horlogerie. En architecture, le calepinage est la grille de pose des panneaux ou des carreaux : la façade du Dongdaemun Design Plaza à Séoul, avec ses 45 133 panneaux d'aluminium tous différents, est un calepinage poussé à l'extrême.",
+    "Dernière famille : ce qui s'ajoute. La quincaillerie, c'est tout le petit métal : zips, boucles, boutons, vis. Sur un vélo, on parle d'accastillage, un mot emprunté aux bateaux, pour les pièces montées sur le cadre : potence, tige de selle, pédalier, freins. Tes « composants noirs », c'est un accastillage noir, ou, dans le jargon, un vélo « stealth ». Les logos ont leur vocabulaire : ton sur ton quand il a la couleur du fond, contrasté sinon ; débossé quand il est enfoncé, embossé quand il ressort, gravé, sérigraphié, brodé. Un logo ton sur ton et débossé, c'est une phrase entière sur la discrétion d'une marque."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Où le voir"
+    ],
+    "rows": [
+     [
+      "Chanfrein",
+      "Arête coupée à plat"
+     ],
+     [
+      "Congé",
+      "Arête arrondie"
+     ],
+     [
+      "Raccord",
+      "Manchon entre deux tubes acier"
+     ],
+     [
+      "Surpiqûre",
+      "Couture visible qui souligne"
+     ],
+     [
+      "Affleurant",
+      "Au même niveau, sans marche"
+     ],
+     [
+      "Calepinage",
+      "La grille des panneaux"
+     ],
+     [
+      "Ton sur ton",
+      "Logo de la couleur du fond"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "raccords.jpg",
+     "cap": "Gros plan sur la douille de direction d'un cadre Schwinn Paramount rouge métallisé, avec ses raccords chromés ajourés qui relient le tube horizontal et le tube diagonal au tube de direction. Photo : David B. Gleason, CC BY-SA 2.0"
+    },
+    {
+     "src": "ando.jpg",
+     "cap": "Intérieur de l'église de la Lumière de Tadao Ando, en noir et blanc : béton lisse, trous de coffrage alignés comme un motif, croix de lumière découpée dans le mur du fond. Photo : Chun-Hung Eric Cheng, CC BY 2.0"
+    }
+   ],
+   "note": "Sur un cadre en aluminium, une soudure lissée (poncée pour disparaître) n'est pas forcément meilleure qu'une soudure apparente : c'est un choix esthétique, et le ponçage coûte. Des cordons visibles, fins et réguliers sont même ce que beaucoup d'amateurs recherchent. Ce qui compte, c'est la régularité.",
+   "citation": "Regarde où deux pièces se touchent : c'est là que l'objet avoue.",
+   "quiz": [
+    {
+     "q": "Un chanfrein, c'est :",
+     "options": [
+      "Une arête arrondie",
+      "Une arête coupée à plat, en biais",
+      "Une couture apparente"
+     ],
+     "bonne": 1,
+     "ok": "Coupée à plat : l'iPhone 5 en avait un, brillant, tout autour. L'arête arrondie, c'est le congé.",
+     "ko": "Non : le chanfrein est une coupe plate en biais. L'arrondi s'appelle un congé."
+    },
+    {
+     "q": "Sur la Royal Oak de 1972, les huit vis de la lunette sont :",
+     "options": [
+      "Cachées sous le verre",
+      "Apparentes et font partie du dessin",
+      "Fausses, purement décoratives"
+     ],
+     "bonne": 1,
+     "ok": "Apparentes, hexagonales, alignées : Gérald Genta a fait de la fixation un ornement.",
+     "ko": "Non : elles sont bien réelles et visibles. C'est l'idée même de la montre."
+    },
+    {
+     "q": "« Accastillage », sur un vélo, désigne :",
+     "options": [
+      "La peinture du cadre",
+      "Les pièces montées sur le cadre (potence, tige de selle, pédalier…)",
+      "Le cadre lui-même"
+     ],
+     "bonne": 1,
+     "ok": "Mot emprunté aux bateaux : tout ce qui s'accroche au cadre. Tes « composants noirs », c'est ça.",
+     "ko": "Non : l'accastillage, ce sont les pièces montées sur le cadre, mot venu de la marine."
+    }
+   ]
+  },
+  {
+   "titre": "Avant 45",
+   "accroche": "Cinquante ans où le monde apprend à dessiner des machines : d'abord des fleurs, puis des zigzags, puis plus rien du tout.",
+   "chiffre": {
+    "v": "4 styles",
+    "t": "Arts and Crafts, Art nouveau, Art déco, Bauhaus : de 1860 à 1933, chaque style répond au précédent. Retiens la chaîne, les dates viendront toutes seules."
+   },
+   "paras": [
+    "Tout commence par une colère anglaise. Vers 1860, William Morris et le mouvement Arts and Crafts refusent les objets laids que les usines produisent en série : ils veulent revenir au geste de l'artisan, à des matières honnêtes, à des assemblages visibles, à des motifs pris dans la nature. Morris fonde sa maison de décoration en 1861. Les mots pour reconnaître ce style : artisanal, fait main, honnête, végétal, chaleureux. C'est la première fois qu'on oppose, en pleine révolution industrielle, la machine et la main. La dispute n'a jamais vraiment cessé.",
+    "Vers 1890, l'Europe entière se met aux courbes. L'Art nouveau tire ses lignes des tiges, des insectes et des cheveux : la fameuse ligne en coup de fouet, qui ondule et revient. Victor Horta à Bruxelles (l'hôtel Tassel, 1893), Hector Guimard et ses entrées de métro à Paris (1900), le Jugendstil en Allemagne, la Sécession à Vienne à partir de 1897. Le nom vient d'une galerie parisienne ouverte en 1895, la Maison de l'Art Nouveau. Les mots : organique, sinueux, asymétrique, végétal. Et une idée à retenir : l'ornement n'est pas collé sur la structure, il est la structure, le fer forgé qui porte est aussi celui qui fleurit.",
+    "Après la Première Guerre, retour à l'ordre et à la géométrie. L'Art déco règne sur les années 1920 et 1930 : zigzags, rayons de soleil, chevrons, lignes verticales, gradins comme des pyramides à étages, matières de luxe (laque, ébène, chrome, marbre). Le Chrysler Building de New York, achevé en 1930, en est le sommet, au sens propre : près de 319 mètres d'acier en arcs. Le style tire son nom de l'Exposition internationale des arts décoratifs et industriels modernes, à Paris en 1925, mais le mot « Art déco » n'apparaît que dans les années 1960. Les mots : géométrique, symétrique, stylisé, luxueux, en gradins.",
+    "En même temps, un courant plus radical veut supprimer l'ornement tout court. Adolf Loos l'avait annoncé dans sa conférence « Ornement et crime », donnée à Vienne en 1910. Le Bauhaus, école fondée à Weimar en 1919 par Walter Gropius, déplacée à Dessau en 1925-1926 puis à Berlin, fermée par les nazis en 1933, en fait une méthode : des formes simples, pensées pour l'industrie, du tube d'acier (le fauteuil Wassily de Marcel Breuer, 1925-1926). Aux Pays-Bas, De Stijl, fondé en 1917, pousse plus loin : angles droits et couleurs primaires, la chaise de Rietveld (conçue vers 1918, peinte en rouge, jaune, bleu et noir vers 1923). En France, Le Corbusier formule ses cinq points vers 1926 : pilotis, toit-terrasse, plan libre, fenêtre en longueur, façade libre. La villa Savoye, à Poissy (1931), les applique tous. Les mots : fonctionnel, dépouillé, rationnel, orthogonal.",
+    "Aux États-Unis, la crise de 1929 pousse les industriels à embaucher des designers pour faire vendre. Le Streamline Moderne naît dans les années 1930 : l'aérodynamique devient un style, même pour des objets qui ne bougent pas. Raymond Loewy redessine un réfrigérateur pour Sears en 1934 et une locomotive de la Pennsylvania Railroad en 1939 ; Norman Bel Geddes publie « Horizons » en 1932 ; Henry Dreyfuss dessine des téléphones. Formes en goutte d'eau, lignes de vitesse horizontales, rondeurs chromées : les mots sont fuselé, aérodynamique, strié, chromé. Ton « tube aéro » de vélo descend directement de là ; et chaque sneaker dite « rétrofuturiste » cite ce moment où l'avenir était une goutte d'eau en chrome."
+   ],
+   "tableau": {
+    "cols": [
+     "Style",
+     "Le mot qui le trahit"
+    ],
+    "rows": [
+     [
+      "Arts and Crafts",
+      "Fait main, nature"
+     ],
+     [
+      "Art nouveau",
+      "Coup de fouet, végétal"
+     ],
+     [
+      "Art déco",
+      "Zigzag, gradins, luxe"
+     ],
+     [
+      "Bauhaus",
+      "Angle droit, tube d'acier"
+     ],
+     [
+      "De Stijl",
+      "Rouge, jaune, bleu, noir"
+     ],
+     [
+      "Streamline",
+      "Goutte d'eau, chrome"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "guimard.jpg",
+     "cap": "Édicule Art nouveau d'Hector Guimard à la station Abbesses : structure en fonte verte, verrière en éventail, enseigne jaune « Métropolitain », rambarde ornementée, avec quelques passants autour. Photo : Alexander Baranov, CC BY 2.0"
+    },
+    {
+     "src": "chrysler.jpg",
+     "cap": "Sommet du Chrysler Building vu d'en bas sur ciel bleu : couronne en acier à arcs superposés, gargouilles d'angle en aigle et flèche, façade claire à lignes verticales. Photo : Jonathan71, domaine public"
+    }
+   ],
+   "note": "Les époques sont souvent baptisées après leur mort. « Art déco » est un mot des années 1960 (le livre de Bevis Hillier date de 1968) pour nommer le style de l'Exposition de 1925. « Mid-century modern » est un titre de livre de 1984. Et le texte de Loos, prononcé en 1910, n'a été imprimé qu'en 1913, en français : la date « 1908 » qu'on lit partout a été donnée après coup.",
+   "citation": "Chaque style répond au précédent : trouve à qui il répond, tu l'as reconnu.",
+   "quiz": [
+    {
+     "q": "Une ligne « en coup de fouet », végétale et asymétrique, c'est :",
+     "options": [
+      "Art déco",
+      "Art nouveau",
+      "Bauhaus"
+     ],
+     "bonne": 1,
+     "ok": "Art nouveau : Guimard, Horta, les fleurs en fer forgé. L'Art déco, lui, revient à la géométrie.",
+     "ko": "Non : le coup de fouet est la signature de l'Art nouveau, vers 1890-1910."
+    },
+    {
+     "q": "Le Bauhaus a été fermé en :",
+     "options": [
+      "1919",
+      "1925",
+      "1933"
+     ],
+     "bonne": 2,
+     "ok": "1933, sous la pression du pouvoir nazi, après Weimar (1919), Dessau (1925-1926) et Berlin.",
+     "ko": "Non : 1919 c'est la fondation à Weimar, 1925 le départ pour Dessau. La fermeture est de 1933."
+    },
+    {
+     "q": "Quel style a mis des formes d'avion sur des réfrigérateurs ?",
+     "options": [
+      "Streamline Moderne",
+      "Arts and Crafts",
+      "De Stijl"
+     ],
+     "bonne": 0,
+     "ok": "Le Streamline américain des années 1930 : Loewy, Bel Geddes, le chrome et la goutte d'eau partout.",
+     "ko": "Non : c'est le Streamline Moderne, l'aérodynamique devenue style aux États-Unis dans les années 1930."
+    }
+   ]
+  },
+  {
+   "titre": "Après 45",
+   "accroche": "Du bois courbé des Eames au plastique criard de Memphis : quarante ans de va-et-vient entre le sage et le fou.",
+   "chiffre": {
+    "v": "1 pièce",
+    "t": "la chaise Panton, dessinée en 1960, présentée en 1967 : une chaise moulée d'un seul bloc de plastique. Tout le Space Age tient dans cet exploit de moulage."
+   },
+   "paras": [
+    "Après la guerre, les techniques de l'aviation passent au salon. Le contreplaqué moulé et la fibre de verre permettent des courbes impossibles jusque-là : la chaise LCW des Eames en 1946, leur Lounge Chair en cuir et coque de bois en 1956, la chaise Tulip d'Eero Saarinen sur un seul pied en 1956. On appelle cette période mid-century modern, un nom popularisé en 1984 par le livre de Cara Greenberg. Au nord, le design scandinave adoucit tout : Arne Jacobsen (chaise Série 7 en 1955, fauteuil Egg en 1958), Alvar Aalto, Hans Wegner, du bois clair, des pieds fuselés qu'on appelle pieds compas. Les mots : organique, fuselé, chaleureux, bois courbé. C'est le modernisme avec un pull.",
+    "En Allemagne, Braun invente le « bon design ». En 1956, Hans Gugelot et Dieter Rams dessinent la radio-phono SK 4, un bloc blanc à couvercle de plexiglas que les Allemands surnomment le cercueil de Blanche-Neige. Rams dirige le design de Braun à partir de 1961 et formule plus tard ses dix principes, résumés par « moins, mais mieux ». L'école d'Ulm, active de 1953 à 1968, fournit la méthode : grille, typographie, gris et blanc, chaque bouton à sa place. Les mots : sobre, rationnel, ordonné, typographique. Jony Ive a souvent dit sa dette envers Rams : la langue d'Apple vient de là.",
+    "Pendant ce temps, l'architecture découvre la poésie du chantier. Le béton brut de Le Corbusier, celui de l'Unité d'habitation de Marseille (1952), donne son nom au brutalisme : le mot « New Brutalism » apparaît chez Alison Smithson en 1953, le critique Reyner Banham le fixe en 1955. Le Barbican à Londres, dans les années 1960 et 1970, l'hôtel de ville de Boston (1968) en sont les monuments. Les mots : massif, monolithique, brut, répétitif, et l'insulte qui va avec : bunker. Longtemps détesté, le style est redevenu chic ; des journalistes parlent même de semelles « brutalistes » pour les sneakers à gros blocs.",
+    "Les années 1960 veulent du plastique, du blanc et de l'orange. C'est le Space Age : la chaise Panton (1960, produite à partir de 1967-1968), le fauteuil Ball d'Eero Aarnio (1963), la machine à écrire Valentine rouge d'Ettore Sottsass pour Olivetti (1969). Les mots : pop, futuriste, bulle, brillant, monobloc. Puis la fête tourne à la provocation. En 1966, l'architecte Robert Venturi répond à Mies van der Rohe : « moins, c'est ennuyeux ». À Milan, en 1981, Sottsass fonde Memphis, baptisé d'après une chanson de Bob Dylan : la bibliothèque Carlton, du stratifié à motifs, des couleurs qui se battent. Le groupe se dissout à la fin des années 1980. Les mots : ludique, kitsch assumé, pastiche, citation, criard.",
+    "Le balancier repart. Les années 1990 reviennent au calme : Muji, créé en 1980 au Japon, vend des objets sans marque ; les designers Jasper Morrison et Naoto Fukasawa théorisent en 2006 le « Super Normal », l'objet si évident qu'on ne le voit plus. Puis les années 2000 gonflent tout : l'iMac G3 translucide de 1998, les objets « blob » bombés et colorés, les intérieurs de voiture en galets. Les mots : translucide, bombé, biomorphique. Les années 2010 aplatissent (écrans, logos, Apple), 2017 remet des semelles énormes et des vestes de randonnée en ville. Tu connais la suite, c'est ton cours sur la mode de 2000 à 2026. Le motif, lui, ne change pas : après chaque sagesse vient une fête, après chaque fête un ménage, tous les quinze à vingt ans."
+   ],
+   "tableau": {
+    "cols": [
+     "Époque",
+     "Les mots"
+    ],
+    "rows": [
+     [
+      "Mid-century",
+      "Fuselé, bois courbé"
+     ],
+     [
+      "Scandinave",
+      "Clair, chaleureux"
+     ],
+     [
+      "Braun, Ulm",
+      "Sobre, grille"
+     ],
+     [
+      "Brutalisme",
+      "Massif, béton brut"
+     ],
+     [
+      "Space Age",
+      "Plastique, bulle"
+     ],
+     [
+      "Memphis",
+      "Criard, pastiche"
+     ],
+     [
+      "Années 2000",
+      "Translucide, blob"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "eames.jpg",
+     "cap": "Eames Lounge Chair et son ottoman vus de dessus dans une salle de musée : cuir noir matelassé, coques en contreplaqué moulé clair, piétement noir à cinq branches. Photo : sailko, CC BY 2.5"
+    },
+    {
+     "src": "memphis.jpg",
+     "cap": "Bibliothèque Carlton d'Ettore Sottsass (Memphis, 1981) de face : étagères inclinées en vert, jaune, rose, rouge, bleu et noir, posée sur un socle à motif moucheté noir et blanc. Photo : Sailko, CC BY 3.0"
+    }
+   ],
+   "note": "Les bornes des époques sont floues et contestées : le mid-century va de 1945 à 1965 ou 1969 selon les auteurs, le brutalisme s'arrête vers 1975 ou 1985, Memphis se dissout en 1987 ou 1988 selon les sources. Donne une décennie, pas une année, et personne ne pourra te reprendre.",
+   "citation": "Après chaque sagesse vient une fête, après chaque fête un ménage.",
+   "quiz": [
+    {
+     "q": "Le mot « brutalisme » vient de :",
+     "options": [
+      "La brutalité des formes",
+      "Le béton brut",
+      "Un critique anglais qui détestait ça"
+     ],
+     "bonne": 1,
+     "ok": "Du « béton brut » de Le Corbusier. Alison Smithson emploie le mot en 1953, Banham le fixe en 1955.",
+     "ko": "Non : de « béton brut », le matériau laissé tel que démoulé. Le mot anglais a gardé le mot français."
+    },
+    {
+     "q": "Memphis, le groupe de design milanais, tire son nom :",
+     "options": [
+      "De la ville égyptienne",
+      "D'une chanson de Bob Dylan",
+      "D'un fabricant de plastique"
+     ],
+     "bonne": 1,
+     "ok": "La chanson tournait pendant la première réunion, en 1981, dit la légende du groupe.",
+     "ko": "Non : d'une chanson de Bob Dylan jouée pendant la réunion fondatrice, en 1981."
+    },
+    {
+     "q": "Lequel de ces objets est le plus proche de l'école de Braun et de Dieter Rams ?",
+     "options": [
+      "Un iPod blanc",
+      "Une bibliothèque Carlton",
+      "Une chaise Panton"
+     ],
+     "bonne": 0,
+     "ok": "L'iPod : grille, sobriété, « moins, mais mieux ». Jony Ive a souvent dit sa dette envers Rams.",
+     "ko": "Non : l'iPod. Carlton, c'est Memphis ; Panton, c'est le Space Age."
+    }
+   ]
+  },
+  {
+   "titre": "Japon",
+   "accroche": "Tu sors d'un mois au Japon et tu entres en Corée : les mots qui expliquent pourquoi tout te semblait « propre ».",
+   "chiffre": {
+    "v": "140",
+    "t": "capsules sur la Nakagin Capsule Tower de Tokyo (1972), démolie en 2022. Le métabolisme japonais rêvait de villes qui changent de cellules comme un corps."
+   },
+   "paras": [
+    "Le premier mot est wabi-sabi : la beauté de ce qui est imparfait, passager, incomplet. Un bol de thé irrégulier, une poutre fendue, un bronze verdi. Le mot est ancien, mais c'est un Américain, Leonard Koren, qui l'a rendu courant en Occident avec un petit livre en 1994. Le kintsugi en est l'image la plus connue : une céramique cassée, réparée à la laque et à la poudre d'or, la cassure montrée au lieu d'être cachée. Les mots : imparfait, asymétrique, patiné, silencieux. Attention au contresens courant : un objet neuf, lisse et beige n'est pas wabi-sabi. Il faut la trace du temps.",
+    "Le deuxième mot est ma : l'intervalle, le vide entre deux choses, qui compte autant que les choses. Un cadran avec trois index, une étagère à moitié vide, le silence entre deux notes. Viennent ensuite kanso, la simplicité, le fait d'enlever ; shibui, une beauté discrète, sans effet, presque austère, qui ne se révèle qu'à l'usage ; et yūgen, la profondeur mystérieuse, ce qu'on devine sans voir. Shibui est le mot exact pour ce que la mode appelle depuis 2023 « quiet luxury » : il a quelques siècles d'avance. Quand tu veux dire « épuré et calme », tu as maintenant trois mots plus précis que « zen », qui est une école du bouddhisme, pas un style.",
+    "Le design industriel japonais a traduit ces idées en objets. Le tabouret Butterfly de Sori Yanagi (1954) : deux coques de contreplaqué courbé reliées par une tige, rien d'autre. Muji, créé en 1980, dont le nom veut dire « produits de qualité sans marque » : du papier kraft, pas de logo, et le slogan « cela suffit ». Naoto Fukasawa y dessine en 1999 un lecteur de CD mural qui ressemble à un ventilateur, avec une cordelette pour l'allumer ; Kenya Hara en est le directeur artistique depuis le début des années 2000. Et la G-Shock de Casio, lancée en 1983 par l'ingénieur Kikuo Ibe avec un cahier des charges en trois dix : survivre à une chute de dix mètres, à dix bars de pression, dix ans de pile. La forme de brique, la lunette qui dépasse du verre, tout vient de là. Les mots : évident, utilitaire, protecteur, sans marque.",
+    "En architecture, le Japon a produit deux langues opposées. Le métabolisme, lancé par un manifeste à la conférence mondiale du design de Tokyo en 1960 (Kenzo Tange, Kisho Kurokawa), rêve de bâtiments qui grandissent par cellules : la Nakagin Capsule Tower de Kurokawa (1972), cent quarante capsules à hublot rond accrochées à deux tours, démolie en 2022. Tadao Ando, lui, fait le contraire : du béton si lisse qu'il paraît soyeux, avec les trous de coffrage alignés comme un motif, et la lumière comme seul ornement, l'église de la Lumière près d'Osaka (1989) en est l'exemple. À Omotesando, tu as peut-être vu Prada par Herzog et de Meuron (2003), une résille de losanges de verre, et Tod's par Toyo Ito (2004), du béton découpé en branches d'arbre. Les mots : capsule, modulaire, béton lisse, résille, lumière découpée.",
+    "Séoul te donne le contrepoint. Le Dongdaemun Design Plaza de Zaha Hadid, ouvert en 2014, est une coque continue sans un seul angle, 45 133 panneaux d'aluminium tous différents, calculés par ordinateur. C'est ce qu'on appelle le design paramétrique : la forme est le résultat d'un calcul, et le mot de style est néo-futuriste. Mets Ando et Hadid côte à côte : les deux sont gris, les deux sont « minimalistes » au sens de la couleur, et ils n'ont rien à voir. L'un est immobile, orthogonal, silencieux ; l'autre est en mouvement, fluide, spectaculaire. C'est la meilleure preuve que « minimaliste » ne suffit jamais : il faut dire la ligne."
+   ],
+   "tableau": {
+    "cols": [
+     "Mot japonais",
+     "Ce qu'il dit"
+    ],
+    "rows": [
+     [
+      "Wabi-sabi",
+      "Beau parce qu'imparfait"
+     ],
+     [
+      "Ma",
+      "Le vide qui compte"
+     ],
+     [
+      "Kanso",
+      "Simplicité, enlever"
+     ],
+     [
+      "Shibui",
+      "Discret, sans effet"
+     ],
+     [
+      "Kintsugi",
+      "La réparation montrée"
+     ],
+     [
+      "Yūgen",
+      "Profondeur devinée"
+     ]
+    ]
+   },
+   "note": "« Zen » n'est pas un style de design : c'est une école du bouddhisme. Quand tu veux dire épuré et calme, les mots justes sont kanso (simplicité) ou shibui (discret). Et wabi-sabi suppose une trace du temps : un objet neuf et lisse n'est pas wabi-sabi, même s'il est beige.",
+   "citation": "Au Japon, le vide est un matériau : dis où il est.",
+   "quiz": [
+    {
+     "q": "Le kintsugi, c'est :",
+     "options": [
+      "Un bol de thé brut",
+      "Une réparation à la laque et à l'or, laissée visible",
+      "Un jardin de pierres"
+     ],
+     "bonne": 1,
+     "ok": "La cassure devient le dessin : le wabi-sabi en acte.",
+     "ko": "Non : le kintsugi est une réparation à la laque et à l'or, montrée au lieu d'être cachée."
+    },
+    {
+     "q": "La G-Shock de 1983 a cette forme de brique parce que :",
+     "options": [
+      "C'était la mode Memphis",
+      "Chaque élément protège le module contre les chocs",
+      "Casio voulait imiter les montres suisses"
+     ],
+     "bonne": 1,
+     "ok": "Kikuo Ibe cherchait une montre qui survit à une chute de dix mètres : la forme suit la protection.",
+     "ko": "Non : la forme vient de la fonction, résister à dix mètres de chute, dix bars, dix ans de pile."
+    },
+    {
+     "q": "La Nakagin Capsule Tower existe encore à Tokyo.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : démolie en 2022. Quelques capsules ont été sauvées et sont exposées ici et là.",
+     "ko": "Faux : elle a été démolie en 2022, cinquante ans après sa construction."
+    }
+   ],
+   "versus": [
+    {
+     "src": "nakagin.jpg",
+     "cap": "Nakagin Capsule Tower à Tokyo entre des immeubles : empilement de capsules blanches à hublot rond, deux cages d'ascenseur rouillées derrière, une voie surélevée au premier plan. Photo : Dllu, CC BY-SA 4.0"
+    },
+    {
+     "src": "ddp.jpg",
+     "cap": "Dongdaemun Design Plaza de Zaha Hadid à Séoul : volume courbe recouvert de panneaux d'aluminium brillants, à gauche, et immeubles de la ville sous un ciel bleu. Photo : Dwxn, CC BY-SA 4.0"
+    }
+   ],
+   "photo": {
+    "src": "yanagi.jpg",
+    "cap": "Tabouret Butterfly de Sori Yanagi vu de face : deux coques de contreplaqué moulé couleur miel jointes au centre, formant des ailes de papillon, sur un fond clair de musée. Photo : tomislav medak, CC BY 2.0"
+   }
+  },
+  {
+   "titre": "Vélo",
+   "accroche": "Tu as dit « alu brut, tubes aéro, roues hautes, composants noirs ». Voilà le reste de la phrase.",
+   "chiffre": {
+    "v": "3 tubes",
+    "t": "le triangle avant : tube supérieur, tube diagonal, tube de selle. Leur dessin dit l'époque et le caractère du vélo avant toute peinture."
+   },
+   "paras": [
+    "D'abord les noms des pièces, sinon rien n'est possible. Le cadre se compose d'un triangle avant, tube supérieur, tube diagonal, tube de selle et douille de direction (le tube court où passe la fourche), et d'un triangle arrière, les haubans, qui descendent de la selle, et les bases, qui partent du pédalier. Devant, la fourche ; dessus, la potence qui tient le cintre (le guidon), la tige de selle ; en bas, le pédalier et ses manivelles ; aux roues, moyeux, rayons, jantes, pneus, et derrière, le pignon. Avec ces mots, « j'aime ce vélo » devient « haubans fins, douille courte, cintre bas », et quelqu'un peut te répondre.",
+    "La géométrie, ensuite. Un tube supérieur horizontal, c'est le vélo classique, la ligne qui file. Un tube incliné vers la selle, c'est le sloping, ou géométrie compacte, popularisée par le Giant TCR à la fin des années 1990 : plus de tige de selle visible, un triangle arrière plus petit. L'empattement, la distance entre les deux axes de roue, dit le tempérament : long, le vélo est stable ; court, il est nerveux. Un cadre de piste, celui dont les fixies urbains reprennent le look, est court, raide, avec un pédalier haut pour ne pas toucher le sol en virage et des pattes arrière horizontales pour tendre la chaîne. Ta « silhouette tendue », c'est ça : peu d'angles, une ligne qui ne redescend pas.",
+    "Les tubes et leur fabrication racontent la matière. Ronds et fins, en acier, assemblés par des raccords brasés : le vélo d'avant 1990. Gros, ou oversize, en aluminium soudé, avec les cordons visibles : les années 1990 et les fixies d'aujourd'hui. Profilés, en goutte d'eau ou en goutte coupée (la queue de Kamm) : l'aéro, né de la piste et du contre-la-montre. L'aluminium peut être hydroformé, c'est-à-dire mis en forme par de l'eau sous pression, ce qui donne des sections qui changent le long du tube. Le carbone se moule d'une pièce : on dit monocoque. Et quand les câbles passent dans le cadre et la potence, on dit que le vélo est intégré, ou « clean » : rien ne dépasse.",
+    "Les roues font la moitié de la silhouette. Une jante basse (jusqu'à 35 millimètres environ) donne un vélo fin et classique ; une jante moyenne (40 à 60) dit déjà « piste » ou « aéro » ; une jante haute (au-delà de 60) devient un aplat de couleur qui mange le vélo. Les roues à bâtons, trois ou cinq branches pleines, et la roue lenticulaire, un disque, sont la version extrême. Rayons radiaux (droits du moyeu à la jante) ou croisés : le premier est plus graphique. Les pneus à flancs beiges, dits tan wall, sont le signal rétro par excellence. Côté finitions, un cadre brut, mat ou brillant, monochrome ou bicolore ; un accastillage noir (le vélo « stealth », tout noir) ou poli (le classique).",
+    "Voici la phrase complète pour un vélo : type, géométrie, tubes, matière et assemblage, finition, roues, accastillage, position. Ton exemple, dit comme un designer : « un single speed au look piste, cadre aluminium légèrement sloping à tubes profilés, soudures apparentes, finition brute monochrome, jantes moyennes ou hautes, accastillage noir, position plongeante : silhouette tendue, rien ne dépasse ». Deux pièges de vocabulaire pour finir. Fixie veut dire pignon fixe : si la roue est libre, c'est un single speed, et le mot de style est « look piste ». Et « aéro » sur un vélo de ville est un style, pas un gain : à 20 km/h, le profil des tubes ne te fait pas gagner de temps, il te fait gagner une ligne."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Sur le vélo"
+    ],
+    "rows": [
+     [
+      "Douille",
+      "Le tube court de la direction"
+     ],
+     [
+      "Haubans",
+      "De la selle à la roue arrière"
+     ],
+     [
+      "Bases",
+      "Du pédalier à la roue arrière"
+     ],
+     [
+      "Sloping",
+      "Tube supérieur incliné"
+     ],
+     [
+      "Profilé",
+      "Tube en goutte d'eau"
+     ],
+     [
+      "Jante haute",
+      "Flanc de jante au-delà de 60 mm"
+     ],
+     [
+      "Accastillage",
+      "Les pièces montées sur le cadre"
+     ]
+    ]
+   },
+   "photo": {
+    "src": "piste.jpg",
+    "cap": "Vélo de piste Pinarello en acier, cadre rose violet, vu de profil : guidon de course chromé, pignon fixe, jantes basses. La piste version classique, avant les tubes profilés et les jantes hautes. Photo : Channone Arif, CC BY 2.0"
+   },
+   "etapes": [
+    {
+     "titre": "Silhouette",
+     "texte": "Tube supérieur horizontal ou sloping ? Position relevée ou plongeante ? Empattement long ou court ?"
+    },
+    {
+     "titre": "Tubes",
+     "texte": "Ronds ou profilés, fins ou oversize ? Raccords brasés ou soudures visibles ? Câbles dedans ou dehors ?"
+    },
+    {
+     "titre": "Finition",
+     "texte": "Brut, mat ou brillant ? Monochrome ou bicolore ? Logos contrastés ou ton sur ton ?"
+    },
+    {
+     "titre": "Roues",
+     "texte": "Hauteur de jante, rayons radiaux ou croisés, pneus noirs ou à flancs beiges."
+    },
+    {
+     "titre": "Accastillage",
+     "texte": "Noir, poli, ou dépareillé ? Une seule couleur de pièces, c'est le secret d'un vélo qui paraît dessiné."
+    }
+   ],
+   "note": "L'Union cycliste internationale a longtemps limité le profil des tubes de cadre à un rapport de 3 pour 1 entre profondeur et largeur ; cette règle a été supprimée en 2016-2017, ce qui a libéré les formes aéro qu'on voit aujourd'hui. Les seuils de hauteur de jante (basse, moyenne, haute) sont ceux des fabricants, pas une norme : à 50 millimètres, dis « profil moyen ».",
+   "citation": "Un vélo se décrit comme une phrase : cadre, tubes, finition, roues, accastillage.",
+   "quiz": [
+    {
+     "q": "Les haubans, c'est :",
+     "options": [
+      "Les tubes qui relient la selle à la roue arrière",
+      "Les câbles de frein",
+      "Les rayons de la roue"
+     ],
+     "bonne": 0,
+     "ok": "Deux tubes fins du triangle arrière. Fins, c'est l'élégance et le confort ; gros, c'est la rigidité.",
+     "ko": "Non : les haubans sont les deux tubes qui descendent de la selle vers l'axe de la roue arrière."
+    },
+    {
+     "q": "Un single speed avec roue libre est un fixie.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : fixie veut dire pignon fixe, pas de roue libre. Le mot de style, c'est « look piste ».",
+     "ko": "Faux : un fixie a un pignon fixe. Avec une roue libre, c'est un single speed."
+    },
+    {
+     "q": "Des pneus à flancs beiges (tan wall) envoient quel signal ?",
+     "options": [
+      "Vitesse",
+      "Rétro",
+      "Tout-terrain"
+     ],
+     "bonne": 1,
+     "ok": "Rétro : le flanc beige rappelle les pneus d'avant le noir de carbone. Deux pneus et un vélo noir devient « vintage ».",
+     "ko": "Non : rétro. C'est le code visuel des vélos anciens, repris sur les fixies urbains."
+    }
+   ]
+  },
+  {
+   "titre": "Montre",
+   "accroche": "Quarante millimètres pour dire une époque entière : les mots pour lire le boîtier, le cadran et le bracelet.",
+   "chiffre": {
+    "v": "8 vis",
+    "t": "sur la lunette octogonale de la Royal Oak (1972). Gérald Genta a transformé la fixation en ornement : l'exemple parfait d'un détail qui fait un style."
+   },
+   "paras": [
+    "Le boîtier d'abord. La carrure, c'est le corps de la montre, vu de côté. La lunette, c'est l'anneau qui entoure le verre, fixe ou tournante. Le fond ferme le dos. Les cornes, ou anses, sont les quatre pattes qui tiennent le bracelet ; l'entrecorne est la distance d'une corne à l'autre, et c'est elle, plus que le diamètre, qui décide si la montre déborde de ton poignet. La couronne sert à régler ; les poussoirs commandent un chronographe. Sur le cadran : les index (les marques des heures, appliqués en relief ou simplement imprimés), les aiguilles, le guichet de date, et le réhaut, cet anneau incliné entre le cadran et le verre. Le verre est en saphir (dur, inrayable) ou en acrylique (doux, chaud, qui se raye et se polit).",
+    "Les formes ont des noms et des familles. Ronde, carrée, rectangulaire : la Tank de Cartier, en 1917, inspirée par le char Renault vu du dessus. Tonneau quand les flancs sont bombés, coussin quand c'est un carré aux côtés gonflés, octogonale pour la Royal Oak. Le bracelet est dit intégré quand il prolonge le boîtier sans rupture : c'est l'invention des années 1970, la Royal Oak d'Audemars Piguet (1972), la Nautilus de Patek Philippe (1976), l'Ingenieur SL d'IWC (1976), trois montres du même homme, Gérald Genta. Les familles d'usage : la montre habillée, fine et sobre, sur cuir ; la plongeuse, à lunette tournante (Submariner, 1953) ; le chronographe (Speedmaster, 1957) ; la montre-outil, faite pour servir ; la digitale (G-Shock, 1983) ; la montre connectée (Apple Watch, 2015).",
+    "Le cadran a son propre vocabulaire, et c'est lui qui fait le plaisir. Un cadran soleillé est brossé en rayons depuis le centre : le reflet tourne avec le poignet. Guilloché : un motif gravé en relief fin, les clous de Paris, les vagues, ou la « tapisserie » à petits carreaux de la Royal Oak. Laqué : lisse et profond. Grené : légèrement granuleux, mat. Émaillé : du verre coloré cuit sur le métal. Fumé : un dégradé du clair au centre vers le sombre au bord. Cadran secteur : des cercles concentriques, années 1930. Cadran panda : fond clair, compteurs sombres. Les aiguilles aussi : bâton (droites), dauphine (triangulaires et facettées), glaive, feuille, et les aiguilles « Mercedes » de Rolex. Une montre lisible dans le noir doit ses index à une matière luminescente, le lume.",
+    "Chaque époque a dessiné ses montres. L'Art déco donne des rectangles et des chiffres stylisés (la Tank). Le Bauhaus inspire des cadrans typographiques sans ornement : la Max Bill de Junghans (1961), la Tangente de Nomos (1992). Les années 1970 inventent le sport-chic en acier à bracelet intégré, avec Genta, et vivent la crise du quartz : la première montre à quartz, la Seiko Astron, date de 1969 ; la Swatch, en plastique et en couleurs pop, de 1983 ; la G-Shock, la même année. Les années 2000 et 2010 voient les boîtiers grossir jusqu'à 44 ou 47 millimètres, puis le retour à 36-40. Et l'Apple Watch Ultra, 49 millimètres de titane, assume d'être un outil au poignet, avec son bouton Action orange.",
+    "La phrase complète pour une montre : type, forme et diamètre, épaisseur, matière et finis du boîtier, cadran (couleur, fini, index), aiguilles, bracelet, style ou époque citée. Exemple pour la Royal Oak : « sport-chic octogonale d'environ 39 millimètres, acier brossé à biseaux polis, cadran bleu à motif tapisserie, index appliqués, aiguilles bâton, bracelet intégré : les années 1970 ». Pour une G-Shock : « montre-outil digitale, boîtier résine en forme de brique, lunette qui protège le verre, lisible, rien de décoratif ». Pour ton Ultra 2 : « boîtier titane brossé de 49 millimètres, verre plat, couronne surdimensionnée, bouton Action orange : l'outil assumé ». Le vrai plaisir d'une montre est dans la finition : brossé, poli, et l'arête entre les deux."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Où"
+    ],
+    "rows": [
+     [
+      "Carrure",
+      "Le corps du boîtier"
+     ],
+     [
+      "Lunette",
+      "L'anneau autour du verre"
+     ],
+     [
+      "Cornes",
+      "Les attaches du bracelet"
+     ],
+     [
+      "Entrecorne",
+      "Distance d'une corne à l'autre"
+     ],
+     [
+      "Soleillé",
+      "Reflet en rayons"
+     ],
+     [
+      "Guilloché",
+      "Motif gravé fin"
+     ],
+     [
+      "Dauphine",
+      "Aiguille triangulaire facettée"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "royaloak.jpg",
+     "cap": "Audemars Piguet Royal Oak (reproduction d'une photo imprimée) : lunette octogonale à huit vis, cadran à motif tapisserie, bracelet intégré, ici en version acier et or. Photo : Clyde94, CC BY-SA 4.0"
+    },
+    {
+     "src": "gshock.jpg",
+     "cap": "Casio G-Shock DW-5000C de face, en gros plan : boîtier carré noir, écran LCD à chiffres, liseré rouge, mentions « PROTECTION » et « G-SHOCK », bracelet en résine noire. Photo : Stollenbaeck, CC BY-SA 4.0"
+    }
+   ],
+   "note": "Le prix de lancement de la Royal Oak (environ 3 300 francs suisses en 1972), son diamètre de 39 millimètres et le nom « petite tapisserie » sont répétés partout mais viennent surtout de la marque et de la presse horlogère : retiens l'idée, une montre d'acier vendue au prix de l'or grâce au dessin et à la finition, plus que les chiffres exacts.",
+   "citation": "Dans une montre, la finition est le style : brossé, poli, et l'arête entre les deux.",
+   "quiz": [
+    {
+     "q": "L'entrecorne, c'est :",
+     "options": [
+      "Le diamètre du cadran",
+      "La distance d'une corne à l'autre",
+      "L'épaisseur du verre"
+     ],
+     "bonne": 1,
+     "ok": "C'est elle, plus que le diamètre, qui décide si la montre déborde du poignet.",
+     "ko": "Non : l'entrecorne est la longueur d'une corne à l'autre, celle qui doit tenir sur ton poignet."
+    },
+    {
+     "q": "Royal Oak (1972), Nautilus (1976), Ingenieur SL (1976) ont un point commun :",
+     "options": [
+      "Le même mouvement",
+      "Le même designer, Gérald Genta",
+      "Le même boîtier en or"
+     ],
+     "bonne": 1,
+     "ok": "Genta a dessiné les trois et inventé le sport-chic en acier à bracelet intégré.",
+     "ko": "Non : le point commun, c'est leur designer, Gérald Genta."
+    },
+    {
+     "q": "Un cadran « soleillé », c'est :",
+     "options": [
+      "Un cadran jaune",
+      "Un cadran brossé en rayons depuis le centre",
+      "Un cadran qui brille la nuit"
+     ],
+     "bonne": 1,
+     "ok": "Le reflet tourne avec le poignet. Rien à voir avec la couleur.",
+     "ko": "Non : soleillé veut dire brossé en rayons depuis le centre, d'où le reflet qui tourne."
+    }
+   ],
+   "photo": {
+    "src": "tank.jpg",
+    "cap": "Montre Cartier Tank en or à boîtier rectangulaire vue en biais : cadran crème à chiffres romains, couronne à cabochon bleu, bracelet en cuir noir sur fond gris-bleu. Photo : Guy Sie, CC BY-SA 2.0"
+   }
+  },
+  {
+   "titre": "Paire",
+   "accroche": "Ton métier. Mais sais-tu dire pourquoi une Samba et une 990 ne racontent pas la même décennie ?",
+   "chiffre": {
+    "v": "1 fenêtre",
+    "t": "d'Air visible sur la Air Max 1 (1987). Tinker Hatfield, architecte de formation, l'a empruntée au Centre Pompidou : la structure montrée au lieu d'être cachée."
+   },
+   "paras": [
+    "L'anatomie, en commençant par le haut. La tige, c'est tout ce qui habille le pied ; les Anglais disent upper. Elle se divise en bout (le toe box, qui donne la forme du devant), avant-pied, quartiers (les côtés), col (le bord autour de la cheville), languette, œillets et leur renfort (l'eyestay), contrefort (la pièce rigide qui tient le talon) et pare-boue, le mudguard, cette bande basse qui fait le tour. Dessous, la semelle intermédiaire, ou midsole, qui amortit (mousse EVA, coussin d'air, billes de polyuréthane), et la semelle d'usure, l'outsole, qui touche le sol. La hauteur de l'ensemble se dit stack. Et la forme sur laquelle la chaussure est montée s'appelle la forme, ou last : c'est elle qui fait qu'une paire chausse large ou étroit.",
+    "Les silhouettes ont des familles, et chaque famille une époque. La tennis, ou court shoe : plate, fine, cuir lisse, la Samba (1949 ou 1950 selon les sources) et la Stan Smith (née Haillet au milieu des années 1960, rebaptisée au nom du joueur dans les années 1970). La running : la Cortez (1972), fine en nylon et daim, puis les runners techniques des années 1990, la Air Max 1 (1987), la Air Max 95 (1995, dessinée par Sergio Lozano d'après l'anatomie du corps). La basket : la Air Force 1 (1982) et la Air Jordan 1 (1985), montantes, à semelle en coque, dite cupsole. La skate : semelle vulcanisée, fine et souple, cuite à chaud avec sa bande de caoutchouc. La chunky, ou dad shoe : la New Balance 990 (1982), la Balenciaga Triple S (2017). La trail, détournée en ville : Salomon XT-6. La « chaussette » : la Flyknit de Nike (2012).",
+    "Pour lire la décennie, compte trois choses : les empiècements, la hauteur de semelle, la brillance. Années 1970 : nylon et daim, deux ou trois pièces, semelle fine. Années 1980 : cuir lisse, grandes pièces, cupsole, basket. Années 1990 : mesh, dix empiècements superposés, technologie visible (le coussin d'Air), touches réfléchissantes. Années 2000 : brillant, verni, monochrome blanc, semelles en bulle. Années 2010 : maille d'une pièce, sobre, puis le retournement de 2017 : semelles énormes, couches empilées, vestes de randonnée en ville, le gorpcore, mot inventé cette année-là par un journaliste de The Cut. Années 2020 : tout revient, jamais pareil, tu connais. Une paire dit sa date par le nombre de ses pièces.",
+    "Le détail, ensuite. Les empiècements sont cousus (surpiqûres visibles, signal artisanal) ou soudés (tige « clean », signal technique). Le cuir est lisse, grainé (dit tumbled), ou retourné : nubuck côté fleur, daim côté chair. La semelle gomme, couleur caramel, est le signal rétro ; la semelle « sail » ou « cream », blanc cassé, imite le jaunissement d'une vieille paire : on dit vieilli, ou aged. Un colorway est une combinaison de couleurs ; le colorway OG est celui de la sortie d'origine ; un retro est une réédition ; une collab un co-marquage. Lifestyle contre performance : la même silhouette peut être une chaussure de sport ou une chaussure de rue. Et le branding se lit comme un détail : swoosh contrasté ou ton sur ton, logo brodé, débossé, en patch.",
+    "La phrase pour une paire : famille et hauteur, silhouette, matières de la tige et nombre d'empiècements, semelle, détails, colorway, époque citée. La Samba, dite comme un designer : « tennis basse, silhouette plate et fine, tige en cuir lisse avec un bout en daim en forme de T, semelle gomme fine : les années 1950 relues par les années 2020 ». La New Balance 990 : « runner épaisse, tige daim et mesh à nombreux empiècements, semelle empilée grise : la technologie des années 1980 et 1990 assumée, le dad shoe d'origine ». La Air Max 1 : « runner des années 1980, tige en trois matières, fenêtre d'Air dans la semelle, colorway rouge, blanc, gris : la structure montrée ». Trois phrases, trois décennies, et un vendeur comprend tout de suite ce que tu cherches."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Sur la paire"
+    ],
+    "rows": [
+     [
+      "Toe box",
+      "Le bout, la forme du devant"
+     ],
+     [
+      "Mudguard",
+      "La bande basse pare-boue"
+     ],
+     [
+      "Contrefort",
+      "Le renfort rigide du talon"
+     ],
+     [
+      "Midsole",
+      "La semelle qui amortit"
+     ],
+     [
+      "Cupsole",
+      "Semelle en coque, basket"
+     ],
+     [
+      "Vulcanisée",
+      "Semelle fine cuite à chaud, skate"
+     ],
+     [
+      "Colorway",
+      "La combinaison de couleurs"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "airmax.jpg",
+     "cap": "Paire de Nike Air Max 1 blanc, gris et rouge posée sur sa boîte, de profil : fenêtre Air visible dans la semelle blanche, virgule rouge sur le côté. Photo : HI 622, CC BY-SA 4.0"
+    },
+    {
+     "src": "chunky.jpg",
+     "cap": "Paire de Balenciaga Triple S argentées, vue de trois quarts : semelle très épaisse blanche, noire et rouge, empiècements en cuir métallisé et maille grise. Le dad shoe de 2017. Photo : Mossmoon, CC BY-SA 4.0"
+    }
+   ],
+   "note": "Les dates des modèles classiques varient d'un an selon les sources : Samba 1949 ou 1950, All Star 1917 mais Chuck Taylor arrivé chez Converse en 1921 et son nom sur la cheville dans les années 1920 ou 1930 selon les sources. Le cours donne les dates des marques quand elles existent ; la recherche jointe signale les écarts.",
+   "citation": "Compte les empiècements et mesure la semelle : tu as la décennie.",
+   "quiz": [
+    {
+     "q": "La fenêtre d'Air visible de la Air Max 1 s'inspire :",
+     "options": [
+      "D'une chaussure de basket",
+      "Du Centre Pompidou",
+      "D'une montre de plongée"
+     ],
+     "bonne": 1,
+     "ok": "Tinker Hatfield, architecte de formation, a vu à Paris un bâtiment qui montre ses tuyaux (1977) et a montré l'amorti.",
+     "ko": "Non : du Centre Pompidou, le bâtiment qui porte sa structure dehors."
+    },
+    {
+     "q": "Une semelle vulcanisée, on la trouve surtout sur :",
+     "options": [
+      "Les runners des années 1990",
+      "Les skate shoes type Vans",
+      "Les dad shoes"
+     ],
+     "bonne": 1,
+     "ok": "Gomme collée et cuite à chaud, fine, souple, avec sa bande de caoutchouc : le code du skate.",
+     "ko": "Non : la vulcanisée est la semelle fine et souple des skate shoes."
+    },
+    {
+     "q": "Quel indice dit « années 1990 » sur une sneaker ?",
+     "options": [
+      "Une tige en cuir lisse d'une seule pièce",
+      "Beaucoup d'empiècements, du mesh et une technologie visible",
+      "Une semelle gomme fine"
+     ],
+     "bonne": 1,
+     "ok": "Les runners des années 1990 superposent les panneaux et montrent l'amorti. La tige d'une pièce, c'est plutôt les années 1980 ou 2000.",
+     "ko": "Non : l'empilement de panneaux, le mesh et la technologie montrée signent les années 1990."
+    }
+   ],
+   "photo": {
+    "src": "samba.jpg",
+    "cap": "Adidas Samba blanche de profil sur un présentoir : trois bandes noires, bout en daim gris, semelle en gomme marron, silhouette plate et fine. Photo : LeDroider, CC0"
+   }
+  },
+  {
+   "titre": "Bâtiment",
+   "accroche": "Une façade est un visage : elle a des yeux, un rythme et une époque. Les mots pour la lire en traversant la rue.",
+   "chiffre": {
+    "v": "5 points",
+    "t": "de Le Corbusier, vers 1926 : pilotis, toit-terrasse, plan libre, fenêtre en longueur, façade libre. Une liste d'il y a un siècle qui décrit encore la moitié des immeubles neufs."
+   },
+   "paras": [
+    "Une façade se lit comme une grille. Verticalement, les travées : une colonne de fenêtres, de haut en bas. Horizontalement, les niveaux. En bas, le soubassement, souvent plus épais ou d'une autre pierre ; en haut, le couronnement, avec sa corniche, la saillie qui termine. Entre les deux, les pleins (le mur) et les vides (les ouvertures), dont le rythme est régulier ou non. Des fenêtres plus hautes que larges sont classiques ; des fenêtres en longueur sont modernes. Les immeubles haussmanniens de Paris obéissent à des règlements du XIXe siècle qui fixent hauteur, alignement et pierre de taille, avec leurs balcons filants, souvent au deuxième et au cinquième étage : un rythme qu'on peut nommer, et donc comparer.",
+    "Deuxième question : la structure est-elle montrée ou cachée ? Les pilotis sont les poteaux qui soulèvent un bâtiment du sol. Le porte-à-faux est un volume qui avance au-dessus du vide. Le mur-rideau est une façade légère de verre et de métal, suspendue devant l'ossature, qui ne porte rien : le Seagram Building de Mies van der Rohe à New York (1958) en est le modèle, et tous les gratte-ciel de verre en descendent. Le brise-soleil, un mot de Le Corbusier, désigne les lames qui coupent le soleil. La résille est une façade en treillis, la coque une enveloppe continue, le voile une paroi mince de béton. On dit qu'une architecture est tectonique quand elle montre comment elle tient, et qu'elle est une peau quand elle le cache.",
+    "Les styles, en une ligne chacun. Classique et néoclassique : colonnes, fronton triangulaire, symétrie. Haussmannien : pierre, balcons filants, alignement. Art nouveau : courbes, fer forgé, asymétrie. Art déco : verticales, gradins, bas-reliefs stylisés. Moderne : boîte blanche sur pilotis, la villa Savoye (1931). Brutaliste : béton brut, masses répétées. High-tech : la structure et les réseaux dehors, le Centre Pompidou (1977), dont les gaines sont colorées par fonction, bleu pour l'air, vert pour l'eau, jaune pour l'électricité, rouge pour les circulations. Déconstructiviste : des volumes qui se heurtent, le Guggenheim de Bilbao en titane (1997). Paramétrique : des courbes calculées, le DDP de Séoul (2014). Et contemporain : tout ce qui se construit maintenant, quel que soit le style.",
+    "Troisième question : l'échelle et le rapport à la rue. L'échelle est humaine quand le bâtiment se mesure au corps, monumentale quand il l'écrase. Le gabarit est l'enveloppe maximale autorisée ; l'alignement, la ligne de la rue ; le retrait, le recul par rapport à elle ; la mitoyenneté, le fait de toucher ses voisins. Les mots qui jugent juste existent : un bâtiment est écrasant quand il nie l'échelle de la rue, poreux quand on peut traverser son rez-de-chaussée, aveugle quand il n'a pas d'ouvertures, monolithique quand il est d'un seul bloc et d'une seule matière, fragmenté quand ses volumes se heurtent. À Tokyo, tu as vu les immeubles crayon, étroits comme leur parcelle, et les façades mangées par les enseignes : deux mots suffisent pour les décrire.",
+    "La phrase pour un bâtiment : style ou époque, nombre de niveaux, matière de la façade, rythme des travées, structure montrée ou cachée, couronnement, rapport à la rue, échelle. Le DDP de Séoul, dit comme un architecte : « coque continue en panneaux d'aluminium, sans angle ni façade au sens classique, structure cachée sous la peau, échelle monumentale, en rupture avec la rue : paramétrique, néo-futuriste ». Le Centre Pompidou : « ossature métallique dehors, réseaux colorés par fonction, escalator en façade, six niveaux, aligné sur une place qu'il laisse vide : high-tech, l'intérieur retourné ». Une fois ces mots en place, « moderne » devient ce qu'il est : le nom d'une époque, pas un synonyme de récent."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Sur la façade"
+    ],
+    "rows": [
+     [
+      "Travée",
+      "Une colonne de fenêtres"
+     ],
+     [
+      "Soubassement",
+      "La base, souvent plus épaisse"
+     ],
+     [
+      "Corniche",
+      "La saillie qui termine en haut"
+     ],
+     [
+      "Pilotis",
+      "Les poteaux qui soulèvent"
+     ],
+     [
+      "Porte-à-faux",
+      "Ce qui avance dans le vide"
+     ],
+     [
+      "Mur-rideau",
+      "Façade de verre suspendue"
+     ],
+     [
+      "Brise-soleil",
+      "Lames contre le soleil"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "haussmann.jpg",
+     "cap": "Angle d'un immeuble haussmannien à Paris en pierre claire : balcons en fer forgé filant sur plusieurs fenêtres, toit en zinc à lucarnes, haie verte au premier plan sous un ciel gris. Photo : Dale Cruse, CC BY 2.0"
+    },
+    {
+     "src": "pompidou.jpg",
+     "cap": "Façade du Centre Pompidou à Paris vue depuis la place : tubes et escalator vitré en chenille rouge et transparent, structure métallique apparente et passants assis au premier plan. Photo : RG72, CC BY-SA 4.0"
+    }
+   ],
+   "liste": [
+    {
+     "titre": "Écrasant",
+     "texte": "Le bâtiment nie l'échelle de la rue : trop haut, trop plein, trop près."
+    },
+    {
+     "titre": "Poreux",
+     "texte": "On traverse son rez-de-chaussée, il laisse passer la ville."
+    },
+    {
+     "titre": "Aveugle",
+     "texte": "Une façade sans ouverture, un mur qui tourne le dos."
+    },
+    {
+     "titre": "Monolithique",
+     "texte": "Un seul bloc, une seule matière, aucune articulation."
+    },
+    {
+     "titre": "Fragmenté",
+     "texte": "Des volumes qui se heurtent, voulus (Gehry) ou non (un centre commercial)."
+    }
+   ],
+   "note": "« Moderne » et « contemporain » ne sont pas synonymes en architecture : le mouvement moderne désigne la période 1920-1960 environ (Le Corbusier, Mies van der Rohe, Gropius) ; un bâtiment d'aujourd'hui est contemporain, même s'il cite les modernes. Dire « immeuble moderne » pour un immeuble de 2024 est le piège le plus courant, et le plus facile à éviter.",
+   "citation": "Une façade se lit comme une partition : trouve le rythme, puis la fausse note.",
+   "quiz": [
+    {
+     "q": "Un mur-rideau, c'est :",
+     "options": [
+      "Un mur épais qui porte",
+      "Une façade légère en verre suspendue devant la structure",
+      "Un rideau de béton"
+     ],
+     "bonne": 1,
+     "ok": "Seagram Building (1958) : la façade ne porte rien, elle habille. Le gratte-ciel de verre vient de là.",
+     "ko": "Non : une peau de verre et de métal accrochée à l'ossature, qui ne porte rien."
+    },
+    {
+     "q": "Le Centre Pompidou (1977) code ses gaines par couleur. Le bleu, c'est :",
+     "options": [
+      "L'électricité",
+      "L'air",
+      "L'eau"
+     ],
+     "bonne": 1,
+     "ok": "Bleu l'air, vert l'eau, jaune l'électricité, rouge les circulations. La fonction devenue décor.",
+     "ko": "Non : bleu veut dire air. Vert pour l'eau, jaune pour l'électricité, rouge pour les circulations."
+    },
+    {
+     "q": "Un immeuble livré en 2024, aux lignes épurées, est « moderne ».",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : il est contemporain. Moderne désigne le mouvement des années 1920-1960.",
+     "ko": "Faux : contemporain. Le mot moderne est pris, il nomme une époque."
+    }
+   ]
+  },
+  {
+   "titre": "Toile",
+   "accroche": "Devant un tableau, on dit « j'aime » ou « je comprends pas ». Dix mots pour dire ce que l'œil fait vraiment.",
+   "chiffre": {
+    "v": "3 plans",
+    "t": "premier plan, second plan, arrière-plan : la première chose à nommer devant une toile. Puis la lumière, puis la touche. Le jugement vient en dernier."
+   },
+   "paras": [
+    "La composition d'abord, comme pour une façade. Le format : portrait (vertical), paysage (horizontal), carré. Le cadrage : serré ou large, et ce qu'il coupe, le hors-champ. Les plans : premier, second, arrière-plan. Les lignes de force : les diagonales, les verticales, les courbes qui conduisent l'œil. Le point de fuite, où convergent les lignes de la perspective, mise au point à Florence par Brunelleschi vers 1415-1420 et mise en règles par Alberti en 1435. La règle des tiers, placer ce qui compte sur les lignes qui coupent l'image en trois, vient d'un traité de peinture de 1797 qui parlait d'abord d'ombre et de lumière. Regarde la Grande Vague d'Hokusai (vers 1831) : une diagonale énorme, le Fuji minuscule au creux, des couleurs posées en aplats, et le cadre qui coupe les barques.",
+    "La lumière ensuite, et sa cousine la valeur, le clair et le foncé que tu connais par le cours sur la couleur. Le clair-obscur est un modelé par forts contrastes de lumière et d'ombre. Le ténébrisme, sa version extrême chez Le Caravage vers 1600 : fond noir bouché, lumière crue qui tombe sur les corps comme un projecteur. Le sfumato de Léonard de Vinci, c'est l'inverse : des contours fondus, enfumés, sans ligne. Le contre-jour place la lumière derrière le sujet. Le modelé donne du volume par les ombres ; l'aplat refuse le volume, c'est une couleur unie et plate. Ta phrase commence toujours par là : « la lumière vient de gauche et sculpte », ou « le fond est bouché, le sujet éclairé en plein ».",
+    "La touche et la matière, enfin, c'est-à-dire la main. La touche est le coup de pinceau : visible, fragmentée (Monet), en virgules (Van Gogh), ou fondue jusqu'à disparaître, on dit alors que la surface est léchée (les académiques, Vermeer). L'empâtement est une pâte épaisse qui fait relief. Le glacis est une couche mince et transparente posée sur une autre, qui donne de la profondeur. Gestuel se dit d'une peinture où le mouvement du bras reste lisible ; le dripping laisse couler. Non finito : laissé volontairement inachevé. Une phrase utile, qui marche aussi pour une photo de produit : « touche visible, pâte épaisse, couleurs saturées » contre « surface lisse, modelé doux, couleurs éteintes ».",
+    "Les mouvements, en chaîne, chacun répondant au précédent. L'académisme : lisse, idéal, sujets nobles. Le romantisme : mouvement, drame, nature déchaînée. Le réalisme : le quotidien et le travail. L'impressionnisme : la touche et la lumière du plein air ; le nom vient d'une moquerie du critique Louis Leroy, en 1874, devant « Impression, soleil levant » de Monet. Le post-impressionnisme : Van Gogh et sa pâte, Gauguin et ses aplats, Cézanne et ses volumes. Le fauvisme : la couleur pure et arbitraire, « Donatello chez les fauves », encore un critique, Louis Vauxcelles, en 1905. Le cubisme : les facettes et les points de vue multiples, Vauxcelles toujours, en 1908, à propos de Braque. L'abstraction : Kandinsky vers 1910-1913, et Hilma af Klint dès 1906. Mondrian : la grille noire et les trois primaires, à partir de 1921. Puis le surréalisme, l'expressionnisme abstrait (les champs de couleur de Rothko, les coulures de Pollock), et le pop : les boîtes de soupe Campbell de Warhol, en 1962, sérigraphiées et répétées.",
+    "Comment décrire, maintenant. Dis d'abord par où ton œil est entré (« par la tache rouge en bas à droite »), puis où il a circulé (« il remonte la diagonale jusqu'au visage »), puis où il a buté (« sur le fond noir »). Ensuite seulement, ce que ça te fait, et ce que ça cite. Trois temps : ce que je vois, ce que ça me fait, ce que ça rappelle. Le Caravage, dit ainsi : « fond noir bouché, lumière rasante venue d'en haut à droite, personnages au premier plan coupés par le cadre, gestes figés : ténébrisme ». Mondrian : « grille noire irrégulière, aplats rouge, jaune, bleu sur fond blanc, aucun modelé, équilibre asymétrique : De Stijl ». Les mêmes mots servent pour une miniature de vidéo : cadrage, aplat, contraste, d'où vient la lumière, où l'œil entre."
+   ],
+   "tableau": {
+    "cols": [
+     "Le mot",
+     "Ce que l'œil voit"
+    ],
+    "rows": [
+     [
+      "Aplat",
+      "Couleur unie, sans modelé"
+     ],
+     [
+      "Modelé",
+      "Ombres qui donnent du volume"
+     ],
+     [
+      "Clair-obscur",
+      "Lumière contre nuit"
+     ],
+     [
+      "Sfumato",
+      "Contours fondus, enfumés"
+     ],
+     [
+      "Empâtement",
+      "Pâte épaisse en relief"
+     ],
+     [
+      "Glacis",
+      "Couche fine, transparente"
+     ],
+     [
+      "Point de fuite",
+      "Où les lignes convergent"
+     ]
+    ]
+   },
+   "versus": [
+    {
+     "src": "caravage.jpg",
+     "cap": "La Vocation de saint Matthieu du Caravage (1599-1600) : scène sombre éclairée par un faisceau de lumière oblique venu de la droite, hommes attablés à gauche et deux figures qui pointent le doigt à droite. Photo : Caravage (reproduction), domaine public"
+    },
+    {
+     "src": "mondrian.jpg",
+     "cap": "Composition II en rouge, bleu et jaune de Piet Mondrian (1930) : grille de lignes noires, grand aplat rouge en haut à droite, petit carré bleu en bas à gauche, petit carré jaune en bas à droite, cases blanches. Photo : Piet Mondrian (reproduction), domaine public"
+    }
+   ],
+   "note": "Les noms de mouvements sont souvent des moqueries de critiques devenues étiquettes : « impressionnisme » (Louis Leroy, 1874), « fauves » (Louis Vauxcelles, 1905), « cubisme » (Vauxcelles encore, 1908). Quand tu lis un nom d'école, cherche qui l'a dit et pourquoi : la moitié du temps, c'était pour se moquer.",
+   "citation": "Dis d'abord par où ton œil est entré ; le jugement viendra tout seul.",
+   "quiz": [
+    {
+     "q": "Le ténébrisme, c'est :",
+     "options": [
+      "Peindre des sujets tristes",
+      "Un fond très sombre et une lumière crue sur les figures",
+      "Peindre la nuit en plein air"
+     ],
+     "bonne": 1,
+     "ok": "Le Caravage vers 1600 : noir bouché, projecteur sur les corps. Ça marche aussi pour décrire une photo de produit sur fond noir.",
+     "ko": "Non : un contraste extrême, fond noir et lumière crue, à la manière du Caravage."
+    },
+    {
+     "q": "Le mot « impressionnisme » vient :",
+     "options": [
+      "D'un manifeste des peintres",
+      "D'un critique moqueur, à propos d'un tableau de Monet",
+      "D'un marchand de couleurs"
+     ],
+     "bonne": 1,
+     "ok": "Louis Leroy, 1874, devant « Impression, soleil levant ». L'insulte est devenue le nom.",
+     "ko": "Non : d'une moquerie de Louis Leroy (1874) sur le titre d'un Monet."
+    },
+    {
+     "q": "Un aplat, c'est :",
+     "options": [
+      "Une couleur posée unie, sans modelé",
+      "Un tableau horizontal",
+      "Une couche transparente"
+     ],
+     "bonne": 0,
+     "ok": "Unie, sans ombre : Hokusai, Gauguin, Mondrian, et la plupart des logos. Son contraire : le modelé.",
+     "ko": "Non : un aplat est une zone de couleur unie, sans volume."
+    }
+   ],
+   "photo": {
+    "src": "hokusai.jpg",
+    "cap": "La Grande Vague de Kanagawa d'Hokusai : estampe bleu de Prusse et crème, grosse vague aux crêtes en griffes, trois barques et le mont Fuji au centre, texte japonais en haut à gauche. Photo : d'après Katsushika Hokusai (reproduction), domaine public"
+   }
+  },
+  {
+   "titre": "Dire",
+   "accroche": "La fiche à garder : une phrase type, trente adjectifs classés, et les six mots qu'on emploie mal.",
+   "chiffre": {
+    "v": "6 cases",
+    "t": "époque, silhouette, proportion, matière, détail, référence. Remplis les six, le reste est du bavardage. Trois cases remplies, c'est déjà un brief."
+   },
+   "paras": [
+    "Voici la phrase type, valable pour tout objet : « C'est un [objet] de style [époque ou mouvement], à silhouette [ligne], [proportion], en [matière] [fini], avec [le détail qui compte], qui cite [référence]. » Ton vélo : « un single speed look piste, silhouette tendue, ramassé, en aluminium brut, avec un accastillage noir, qui cite le vélodrome ». Une Royal Oak : « une montre sport-chic des années 1970, octogonale, fine pour sa taille, en acier brossé à biseaux polis, avec huit vis apparentes, qui cite le hublot de scaphandre ». Un immeuble haussmannien : « un immeuble du XIXe, ordonnancé, massif mais régulier, en pierre de taille, avec ses balcons filants, qui cite le classicisme ». Un Mondrian : « une toile De Stijl, orthogonale, asymétrique, en aplats, avec une grille noire, qui cite rien et c'est le but ».",
+    "Les adjectifs, classés pour que tu les retrouves. Pour la ligne : tendu, fluide, anguleux, galbé, organique, géométrique, fuselé. Pour la proportion : élancé, trapu, massif, aérien, ramassé, planté. Pour la matière et le fini : brut, poli, brossé, mat, satiné, patiné, translucide. Pour le caractère : sobre, dépouillé, ornemental, ludique, tapageur, utilitaire, technique, artisanal, luxueux, rétro, futuriste. Règle du jeu : remplace « joli » par deux de ces adjectifs et un nom d'époque. « Joli vélo » devient « tendu, brut, look piste ». « Belle montre » devient « fine, brossée, Bauhaus ». Ça marche à l'oral, dans un DM, dans un brief, et ça marche surtout avec Claude.",
+    "Les six mots qu'on emploie mal, et comment les remettre d'aplomb. Minimaliste parle de quantité (peu d'éléments), jamais de ligne : ajoute toujours tendu ou galbé. Vintage désigne une pièce d'origine, ancienne, vingt ans ou plus dans l'usage courant ; rétro désigne du neuf qui imite l'ancien : une Samba de 2025 est rétro, pas vintage. Moderne nomme le mouvement des années 1920 à 1960 ; ce qui se fait aujourd'hui est contemporain. Design est une discipline, pas un style : « c'est design » ne dit rien, dis sobre, ou épuré, ou Braun. Brutaliste vient du béton brut, pas de brutal. Et iconique, le mot le plus usé de ton métier : remplace-le par ce que l'objet a changé (« la première semelle à amorti visible »), sinon tais-le.",
+    "Comment t'entraîner sans y passer des heures. Un objet par jour, pendant deux semaines : écris la phrase type, puis vérifie un seul fait, l'époque, en une recherche. Note les mots qui te manquaient dans un coin de Tokn ou de damienprime, « mots du jour ». Au bout de quinze objets, tu auras ton vocabulaire à toi, celui des choses que tu regardes vraiment : des paires, des vélos, des vitrines, des miniatures. Et retourne-le vers tes demandes : au lieu de « fais-moi un truc beau », écris « sobre, tendu, matière brute, référence Braun années 1960 ». Quatre mots de ce cours valent dix allers-retours, avec un designer comme avec une IA.",
+    "Une dernière chose, la plus importante. Les mots décrivent, ils ne décident pas. Un objet parfaitement décrit peut toujours te déplaire, et c'est ton droit : le vocabulaire sert à dire pourquoi, pas à avoir raison. Mieux, il te donne ton profil de goût : « j'aime le tendu et le brut, pas le galbé et le brillant » est une phrase qui t'évite dix achats ratés et qui permet à n'importe qui de te proposer le bon vélo du premier coup. Les mêmes mots servent pour tes miniatures (cadrage, aplat, contraste), pour le brief de ta marque, pour ta prochaine paire. Aucun style n'est meilleur qu'un autre. La seule faute est de dire un mot pour un autre, parce que l'autre comprend autre chose."
+   ],
+   "tableau": {
+    "cols": [
+     "Famille",
+     "Les mots"
+    ],
+    "rows": [
+     [
+      "Ligne",
+      "Tendu, fluide, anguleux, galbé"
+     ],
+     [
+      "Proportion",
+      "Élancé, trapu, massif, aérien"
+     ],
+     [
+      "Matière",
+      "Brut, poli, brossé, mat, patiné"
+     ],
+     [
+      "Caractère",
+      "Sobre, ornemental, ludique, utilitaire"
+     ],
+     [
+      "Époque",
+      "Déco, moderne, mid-century, Y2K"
+     ]
+    ]
+   },
+   "etapes": [
+    {
+     "titre": "Vingt mètres",
+     "texte": "Regarde l'objet de loin, ou plisse les yeux : nomme la ligne (tendu, galbé, anguleux) et la proportion (élancé, trapu, massif)."
+    },
+    {
+     "titre": "Deux mètres",
+     "texte": "Nomme la matière et le fini : brut, brossé, poli, mat, grainé. Puis ce qu'elle deviendra : patine ou usure."
+    },
+    {
+     "titre": "Vingt centimètres",
+     "texte": "Trouve la jonction qui compte (couture, soudure, vis, arête) et dis si elle est montrée ou cachée, régulière ou non."
+    },
+    {
+     "titre": "Époque",
+     "texte": "Trouve ce que l'objet cite : un style, un objet précis, une décennie. Vérifie une date en une recherche."
+    },
+    {
+     "titre": "Phrase",
+     "texte": "Écris la phrase type, six cases. Relis : si « joli », « moderne » ou « iconique » traînent encore, remplace-les."
+    }
+   ],
+   "liste": [
+    {
+     "titre": "Minimaliste",
+     "texte": "Peu d'éléments. Ne dit rien de la ligne : ajoute tendu, galbé ou anguleux."
+    },
+    {
+     "titre": "Vintage",
+     "texte": "Pièce d'origine, vingt ans ou plus dans l'usage. Le neuf qui imite l'ancien est rétro."
+    },
+    {
+     "titre": "Moderne",
+     "texte": "Le mouvement des années 1920-1960. Pour aujourd'hui, dis contemporain."
+    },
+    {
+     "titre": "Design",
+     "texte": "Une discipline, pas un style. Dis sobre, épuré, ou nomme l'école."
+    },
+    {
+     "titre": "Brutaliste",
+     "texte": "Du béton brut, pas de la brutalité. Massif, répétitif, matière nue."
+    },
+    {
+     "titre": "Iconique",
+     "texte": "Remplace par ce que l'objet a changé. Sinon, le mot ne dit rien."
+    }
+   ],
+   "note": "Ce cours donne des mots, pas des verdicts : aucun style n'est meilleur qu'un autre, et ton goût reste le tien. La seule faute est de dire « moderne » pour « récent » ou « vintage » pour « vieux », parce que l'autre comprend autre chose que ce que tu voulais dire.",
+   "citation": "Six cases remplies valent mieux que « c'est beau » : tu sais ce que tu aimes, et tu peux le demander.",
+   "quiz": [
+    {
+     "q": "« Vintage » et « rétro », c'est pareil.",
+     "options": [
+      "Vrai",
+      "Faux"
+     ],
+     "bonne": 1,
+     "ok": "Faux : vintage, c'est une pièce d'origine ancienne ; rétro, c'est du neuf qui imite l'ancien. Une Samba de 2025 est rétro.",
+     "ko": "Faux : une pièce vintage est d'époque ; une pièce rétro est neuve et imite."
+    },
+    {
+     "q": "Quelle case manque à la phrase « un fixie à silhouette tendue, cadre alu brut, roues hautes, qui cite la piste » ?",
+     "options": [
+      "La matière",
+      "La proportion",
+      "La référence"
+     ],
+     "bonne": 1,
+     "ok": "Rien sur la proportion : élancé ? ramassé ? masse en bas ? C'est la case qu'on oublie le plus souvent.",
+     "ko": "Non : la matière (alu brut) et la référence (la piste) sont là. Il manque la proportion."
+    },
+    {
+     "q": "Pour demander un visuel à quelqu'un, le brief le plus utile est :",
+     "options": [
+      "« Fais un truc beau et moderne »",
+      "« Sobre, tendu, matière brute, référence Braun années 1960 »",
+      "« Comme d'habitude, mais mieux »"
+     ],
+     "bonne": 1,
+     "ok": "Quatre mots de ce cours valent dix allers-retours. C'est aussi vrai avec Claude.",
+     "ko": "Non : le brief utile nomme la ligne, la matière, le caractère et une référence."
+    }
+   ]
+  }
+ ],
+ "credits_titre": "Sources : Lippincott's Magazine (Sullivan, 1896), Fondation Le Corbusier, Bauhaus Dessau, Vitra Design Museum, V&A, MoMA, Design Museum (Londres), Braun et Dieter Rams Foundation, Audemars Piguet, Casio, Nike, adidas, New Balance, Converse, Centre Pompidou, DDP Séoul, Zaha Hadid Architects, Nakagin Capsule Tower Preservation Project, Musée d'Orsay, Muji, Markowsky 1992, UCI, Giant. Détail et incertains : recherche.md sur GitHub (https://github.com/damienrsl/cours-design/blob/main/recherche.md). Photos : Wikimedia Commons, crédits sous chaque image. Tous les cours : https://damienrsl.github.io/cours-vetement/",
+ "credits": [],
+ "_melange": true
+}
