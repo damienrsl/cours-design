@@ -2,3 +2,4 @@ outils/
 captures/
 .DS_Store
 ch*.json
+*.bak-*
